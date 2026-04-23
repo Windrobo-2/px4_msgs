@@ -1,4 +1,3 @@
-# Rover Attitude Setpoint
+uint64 timestamp # time since system start (microseconds)
 
-uint64 timestamp      # [us] Time since system start
-float32 yaw_setpoint  # [rad] [@range -inf, inf] [@frame NED] Yaw setpoint
+float32 yaw_setpoint # [rad] Expressed in NED frame
